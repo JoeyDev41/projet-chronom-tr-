@@ -7,7 +7,7 @@ window.onload = function(){
     btn_start = document.getElementById('start');
     btn_stop = document.getElementById('stop');
     t;
-    ms = 0, s = 0, mn = 0, h = 0;
+    ms = 0; s = 0; mn = 0; h = 0;
 
 }
 
